@@ -23,7 +23,8 @@ This repository is a public baseline of the existing local EFI configurations. S
 | Keyboard | Internal PS/2 keyboard | Working baseline |
 | Audio | Realtek ALC256 codec, subsystem 1462:13FE | Partially working; internal digital microphone is not supported by this configuration |
 | Card reader | Realtek RTS5129 | Not tested |
-| Camera | Bison webcam, USB | Not tested |
+| USB | Intel xHCI controller and USB ports | Working with the included USBToolBox.kext and UTBMap.kext; the device ports are mapped for this laptop |
+| Camera | Bison webcam, connected directly over USB | Working; no camera-specific kext is required. It uses the working USB mapping |
 
 ## Software baseline
 
