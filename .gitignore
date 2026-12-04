@@ -1,0 +1,26 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Local EFI logs and diagnostics
+*.log
+*.txt
+SysReport/
+Diagnostics/
+
+# Private identifiers, local backups and evidence
+private/
+backups/
+backup/
+evidence/
+logs/
+sysreport/
+*.bak
+*.backup
+
+# Local tooling and generated artifacts
+build/
+dist/
+Downloads/
