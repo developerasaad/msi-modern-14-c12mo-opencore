@@ -1,6 +1,6 @@
 # Credits and third-party licensing
 
-This repository contains an OpenCore configuration assembled for the MSI Modern 14 C12MO. It does not claim authorship of any third-party project, binary, ACPI compiler output or graphics payload.
+This configuration includes and references the projects below. Their components retain their respective licenses.
 
 ## Upstream projects included or referenced
 
@@ -8,7 +8,7 @@ This repository contains an OpenCore configuration assembled for the MSI Modern 
 - [Acidanthera Lilu](https://github.com/acidanthera/Lilu).
 - [Acidanthera VirtualSMC](https://github.com/acidanthera/VirtualSMC).
 - [Acidanthera VoodooPS2](https://github.com/acidanthera/VoodooPS2).
-- [Acidanthera AppleALC](https://github.com/acidanthera/AppleALC).
+- [AlderLakeAudio](https://github.com/developerasaad/AlderLakeAudio) by Asaad Khan. The production EFI includes its v0.1.4 AppleALC and TGLDmic builds. AppleALC derives from [Acidanthera AppleALC](https://github.com/acidanthera/AppleALC); TGLDmic derives from [labrouss/TGLDmic](https://github.com/labrouss/TGLDmic) through [TGLDmic-Enhanced](https://github.com/rodrigosalesf/TGLDmic-Enhanced) and contains Intel Sound Open Firmware. The release license, notice and third-party license texts are in [LICENSES/AlderLakeAudio](LICENSES/AlderLakeAudio).
 - [Acidanthera NVMeFix](https://github.com/acidanthera/NVMeFix).
 - [Acidanthera BrightnessKeys](https://github.com/acidanthera/BrightnessKeys).
 - [Acidanthera RestrictEvents](https://github.com/acidanthera/RestrictEvents).
@@ -21,12 +21,8 @@ This repository contains an OpenCore configuration assembled for the MSI Modern 
 - [AMFIAnchor](https://github.com/b00t0x/AMFIAnchor) and its WhateverXe signing anchor injector.
 - [OpenCore Simplify](https://github.com/lzhoang2801/OpCore-Simplify), which informed parts of the original configuration workflow but is not required to use this repository.
 
-The ACPI tables and patches are hardware-specific material from the target firmware and are included as part of the configuration baseline. Review upstream notices and licenses before redistributing modified binaries or source-derived material.
+The ACPI tables and patches are specific to the target firmware. WhateverXe Graphics is downloaded separately and is not bundled here.
 
-## Licensing status
+## Licensing
 
-The MIT license in this repository applies only to Asaad Khan's original documentation and configuration work, to the extent permitted by the upstream licenses. It does not override third-party licenses. The bundled EFI contains third-party binaries whose licenses remain those of their upstream projects.
-
-The repository intentionally does not bundle the WhateverXe Graphics `.pkg`, proprietary Apple graphics binaries or other Apple payloads. Download those only from the official upstream links documented in `INSTALLATION.md`.
-
-Before publication, maintainers should retain the upstream license and notice files required by each binary distribution. This working release includes attribution and upstream links, but a complete component-by-component license-text audit remains a release review item.
+The repository's MIT license covers Asaad Khan's original configuration and documentation to the extent permitted by upstream licenses. Bundled third-party components retain their own terms. AlderLakeAudio's original material remains subject to its own license; its inclusion here does not grant additional rights to redistribute or modify that material. See the retained AlderLakeAudio license and notice for details. Consult the upstream projects for the licenses of the other components.
