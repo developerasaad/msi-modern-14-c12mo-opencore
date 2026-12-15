@@ -17,7 +17,7 @@ OpenCore configuration for the MSI Modern 14 C12MO running macOS Sequoia. The pr
 | Bluetooth | Intel AX211 | Not working; under development |
 | Touchpad | ELAN 04F3:3282 I2C | Initial taps can be missed |
 | Keyboard | Internal PS/2 | Working baseline |
-| Audio | Realtek ALC256, subsystem 1462:13FE | AlderLakeAudio; current EFI integration not hardware-tested |
+| Audio | Realtek ALC256, subsystem 1462:13FE | AlderLakeAudio; current EFI integration hardware-tested |
 | Card reader | Realtek RTS5129 | Not tested |
 | USB | Intel xHCI | Working with the included USBToolBox and laptop-specific UTBMap |
 | Camera | Bison USB webcam | Working with the included USB mapping |
